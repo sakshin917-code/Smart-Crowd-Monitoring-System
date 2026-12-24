@@ -1,0 +1,21 @@
+# Java build files
+backend/target/
+*.class
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# IDE files
+.idea/
+.vscode/
+
+# Sensitive configuration
+backend/src/main/resources/application.properties
+backend/src/main/resources/application-local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
